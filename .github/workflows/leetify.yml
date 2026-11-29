@@ -1,45 +1,37 @@
-import json
-import os
-import sys
-import urllib.error
-import urllib.parse
-import urllib.request
+name: Leetify fetch
 
-BASE_URL = "https://api-public.cs-prod.leetify.com"
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
 
+permissions:
+  contents: write
 
-def get(path, params):
-    key = os.environ.get("LEETIFY_API_KEY")
-    if not key:
-        sys.exit("Не задано змінну середовища LEETIFY_API_KEY")
-    url = f"{BASE_URL}{path}?{urllib.parse.urlencode(params)}"
-    req = urllib.request.Request(url, headers={"_leetify_key": key})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        sys.exit(f"HTTP {e.code} для {path}: {e.read().decode('utf-8', 'replace')}")
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-def main():
-    steam_id = os.environ.get("STEAM64_ID")
-    if not steam_id:
-        sys.exit("Не задано змінну середовища STEAM64_ID")
-    params = {"steam64_id": steam_id}
+      - name: Fetch Leetify data
+        env:
+          LEETIFY_API_KEY: ${{ secrets.LEETIFY_API_KEY }}
+          STEAM64_ID: ${{ secrets.STEAM64_ID }}
+        run: python fetch_leetify.py
 
-    profile = get("/v3/profile", params)
-    matches = get("/v3/profile/matches", params)
-
-    with open("raw_profile.json", "w", encoding="utf-8") as f:
-        json.dump(profile, f, indent=2, ensure_ascii=False)
-    with open("raw_matches.json", "w", encoding="utf-8") as f:
-        json.dump(matches, f, indent=2, ensure_ascii=False)
-    with open("raw_matches_first.json", "w", encoding="utf-8") as f:
-        json.dump(matches[:1] if isinstance(matches, list) else matches, f, indent=2, ensure_ascii=False)
-
-    count = len(matches) if isinstance(matches, list) else "?"
-    print(f"Готово. Матчів: {count}. Файли: raw_profile.json, raw_matches.json, raw_matches_first.json")
-
-
-if __name__ == "__main__":
-    main()
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/profile.json data/matches.json
+          if git diff --cached --quiet; then
+            echo "Змін немає"
+          else
+            git commit -m "Update Leetify data"
+            git push
+          fi
