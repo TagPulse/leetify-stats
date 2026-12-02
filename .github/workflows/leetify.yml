@@ -2,7 +2,7 @@ name: Leetify fetch
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
