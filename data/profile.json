@@ -1,15 +1,15 @@
 {
   "privacy_mode": "public",
   "winrate": 0.6786,
-  "total_matches": 114,
+  "total_matches": 115,
   "first_match_date": "2025-12-14T19:52:23.000Z",
   "name": "Veniyu",
   "bans": [],
   "steam64_id": "76561199634769160",
   "id": "ba61c36f-d9ac-4a8a-bab9-ecc6e95b2cf7",
   "ranks": {
-    "leetify": 0.27999999999999997,
-    "premier": 8245,
+    "leetify": 0.48,
+    "premier": 8602,
     "faceit": null,
     "faceit_elo": null,
     "wingman": 5,
@@ -42,38 +42,57 @@
     ]
   },
   "rating": {
-    "aim": 54.3795,
+    "aim": 52.7903,
     "positioning": 65.1732,
-    "utility": 39.8962,
-    "clutch": 0.1033,
-    "opening": 0.0355,
-    "ct_leetify": 0.0083,
-    "t_leetify": -0.0031
+    "utility": 42.9651,
+    "clutch": 0.1048,
+    "opening": 0.0326,
+    "ct_leetify": 0.0133,
+    "t_leetify": -0.0044
   },
   "stats": {
-    "accuracy_enemy_spotted": 33.054,
-    "accuracy_head": 14.3737,
-    "counter_strafing_good_shots_ratio": 71.232,
-    "ct_opening_aggression_success_rate": 54.2722,
-    "ct_opening_duel_success_percentage": 51.6298,
-    "flashbang_hit_foe_avg_duration": 2.123,
-    "flashbang_hit_foe_per_flashbang": 0.4356,
-    "flashbang_hit_friend_per_flashbang": 0.3719,
-    "flashbang_leading_to_kill": 3.6054,
-    "flashbang_thrown": 4.0174,
-    "he_foes_damage_avg": 9.3297,
-    "he_friends_damage_avg": 0.197,
-    "preaim": 8.6525,
-    "reaction_time_ms": 610.337,
-    "spray_accuracy": 33.0527,
-    "t_opening_aggression_success_rate": 59.0984,
-    "t_opening_duel_success_percentage": 52.3731,
-    "traded_deaths_success_percentage": 44.8863,
-    "trade_kill_opportunities_per_round": 0.2532,
-    "trade_kills_success_percentage": 52.8703,
-    "utility_on_death_avg": 363.8655
+    "accuracy_enemy_spotted": 32.718,
+    "accuracy_head": 14.8258,
+    "counter_strafing_good_shots_ratio": 71.078,
+    "ct_opening_aggression_success_rate": 54.6178,
+    "ct_opening_duel_success_percentage": 51.9587,
+    "flashbang_hit_foe_avg_duration": 2.283,
+    "flashbang_hit_foe_per_flashbang": 0.4909,
+    "flashbang_hit_friend_per_flashbang": 0.3743,
+    "flashbang_leading_to_kill": 3.6284,
+    "flashbang_thrown": 4.0303,
+    "he_foes_damage_avg": 9.123,
+    "he_friends_damage_avg": 0.1775,
+    "preaim": 8.7015,
+    "reaction_time_ms": 613.371,
+    "spray_accuracy": 31.7987,
+    "t_opening_aggression_success_rate": 58.8379,
+    "t_opening_duel_success_percentage": 49.7342,
+    "traded_deaths_success_percentage": 47.2955,
+    "trade_kill_opportunities_per_round": 0.2468,
+    "trade_kills_success_percentage": 52.9948,
+    "utility_on_death_avg": 362.7213
   },
   "recent_matches": [
+    {
+      "id": "41303459-478a-4e89-916f-048fc7edf3cd",
+      "finished_at": "2026-12-06T17:47:47.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 8602,
+      "rank_type": 11,
+      "map_name": "de_nuke",
+      "leetify_rating": -0.0352,
+      "score": [
+        13,
+        9
+      ],
+      "preaim": 8.76,
+      "reaction_time_ms": 641,
+      "accuracy_enemy_spotted": 22.5,
+      "accuracy_head": 15.22,
+      "spray_accuracy": 18.37
+    },
     {
       "id": "c06bd5db-4d0d-46b8-a5e0-e42c3de9bf2c",
       "finished_at": "2026-12-05T21:36:56.000Z",
@@ -1954,31 +1973,12 @@
       "accuracy_enemy_spotted": 23.81,
       "accuracy_head": 18.18,
       "spray_accuracy": 45.45
-    },
-    {
-      "id": "8ebbe880-a89c-4edb-a649-32bbfb986485",
-      "finished_at": "2026-11-24T08:54:56.000Z",
-      "data_source": "matchmaking",
-      "outcome": "win",
-      "rank": 3689,
-      "rank_type": 11,
-      "map_name": "de_nuke",
-      "leetify_rating": -0.0408,
-      "score": [
-        13,
-        1
-      ],
-      "preaim": 10.61,
-      "reaction_time_ms": 734,
-      "accuracy_enemy_spotted": 27.63,
-      "accuracy_head": 6.98,
-      "spray_accuracy": 31.58
     }
   ],
   "recent_teammates": [
     {
       "steam64_id": "76561199454012747",
-      "recent_matches_count": 87
+      "recent_matches_count": 88
     },
     {
       "steam64_id": "76561199863911261",
