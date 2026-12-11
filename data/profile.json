@@ -1,7 +1,7 @@
 {
   "privacy_mode": "public",
   "winrate": 0.5333,
-  "total_matches": 153,
+  "total_matches": 154,
   "first_match_date": "2025-12-14T19:52:23.000Z",
   "name": "Veniyu",
   "bans": [],
@@ -74,6 +74,25 @@
     "utility_on_death_avg": 326.1696
   },
   "recent_matches": [
+    {
+      "id": "ee1a324d-4476-4f66-9dad-d27bca61e25d",
+      "finished_at": "2026-12-11T10:47:42.000Z",
+      "data_source": "matchmaking_wingman",
+      "outcome": "loss",
+      "rank": 5,
+      "rank_type": 7,
+      "map_name": "de_overpass",
+      "leetify_rating": 0.065,
+      "score": [
+        6,
+        9
+      ],
+      "preaim": 6.8,
+      "reaction_time_ms": 602,
+      "accuracy_enemy_spotted": 31.55,
+      "accuracy_head": 14.04,
+      "spray_accuracy": 31.25
+    },
     {
       "id": "2a289a4e-a35e-489c-8667-72a5b654ab45",
       "finished_at": "2026-12-10T16:44:19.000Z",
@@ -1954,25 +1973,6 @@
       "accuracy_enemy_spotted": 30.82,
       "accuracy_head": 4.35,
       "spray_accuracy": 30.3
-    },
-    {
-      "id": "ffd39d08-a2a3-4e98-92d9-6ac484b919a9",
-      "finished_at": "2026-11-30T19:47:25.000Z",
-      "data_source": "matchmaking_wingman",
-      "outcome": "win",
-      "rank": 4,
-      "rank_type": 7,
-      "map_name": "de_overpass",
-      "leetify_rating": 0.0165,
-      "score": [
-        9,
-        2
-      ],
-      "preaim": 12.13,
-      "reaction_time_ms": 641,
-      "accuracy_enemy_spotted": 26.72,
-      "accuracy_head": 7.69,
-      "spray_accuracy": 21.88
     }
   ],
   "recent_teammates": [
