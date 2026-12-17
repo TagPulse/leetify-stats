@@ -1,15 +1,15 @@
 {
   "privacy_mode": "public",
-  "winrate": 0.5172,
-  "total_matches": 196,
+  "winrate": 0.4828,
+  "total_matches": 197,
   "first_match_date": "2025-12-14T19:52:23.000Z",
   "name": "Veniyu",
   "bans": [],
   "steam64_id": "76561199634769160",
   "id": "ba61c36f-d9ac-4a8a-bab9-ecc6e95b2cf7",
   "ranks": {
-    "leetify": -0.44999999999999996,
-    "premier": 9414,
+    "leetify": -0.8500000000000001,
+    "premier": 9051,
     "faceit": null,
     "faceit_elo": null,
     "wingman": 6,
@@ -42,38 +42,57 @@
     ]
   },
   "rating": {
-    "aim": 65.5422,
-    "positioning": 44.8283,
-    "utility": 46.3614,
-    "clutch": 0.1091,
-    "opening": -0.0107,
-    "ct_leetify": 0.0036,
-    "t_leetify": -0.0128
+    "aim": 65.9097,
+    "positioning": 47.6078,
+    "utility": 45.6806,
+    "clutch": 0.0925,
+    "opening": -0.0052,
+    "ct_leetify": -0.0056,
+    "t_leetify": -0.0115
   },
   "stats": {
-    "accuracy_enemy_spotted": 34.386,
-    "accuracy_head": 11.6169,
-    "counter_strafing_good_shots_ratio": 81.5228,
-    "ct_opening_aggression_success_rate": 26.6725,
-    "ct_opening_duel_success_percentage": 37.377,
-    "flashbang_hit_foe_avg_duration": 2.4234,
-    "flashbang_hit_foe_per_flashbang": 0.4014,
+    "accuracy_enemy_spotted": 34.7343,
+    "accuracy_head": 11.4034,
+    "counter_strafing_good_shots_ratio": 81.4581,
+    "ct_opening_aggression_success_rate": 26.3937,
+    "ct_opening_duel_success_percentage": 38.9897,
+    "flashbang_hit_foe_avg_duration": 2.4471,
+    "flashbang_hit_foe_per_flashbang": 0.3933,
     "flashbang_hit_friend_per_flashbang": 0.4989,
-    "flashbang_leading_to_kill": 6.6257,
-    "flashbang_thrown": 5.3222,
-    "he_foes_damage_avg": 11.5419,
-    "he_friends_damage_avg": 1.3474,
-    "preaim": 8.4666,
-    "reaction_time_ms": 585.6778,
-    "spray_accuracy": 35.2746,
-    "t_opening_aggression_success_rate": 55.2817,
-    "t_opening_duel_success_percentage": 39.407,
-    "traded_deaths_success_percentage": 45.2439,
-    "trade_kill_opportunities_per_round": 0.2377,
-    "trade_kills_success_percentage": 40.6894,
-    "utility_on_death_avg": 270.1373
+    "flashbang_leading_to_kill": 6.0011,
+    "flashbang_thrown": 5.1132,
+    "he_foes_damage_avg": 11.4212,
+    "he_friends_damage_avg": 1.3333,
+    "preaim": 8.4104,
+    "reaction_time_ms": 586.8328,
+    "spray_accuracy": 35.7218,
+    "t_opening_aggression_success_rate": 58.7108,
+    "t_opening_duel_success_percentage": 43.002,
+    "traded_deaths_success_percentage": 46.1821,
+    "trade_kill_opportunities_per_round": 0.2352,
+    "trade_kills_success_percentage": 40.9609,
+    "utility_on_death_avg": 268.1742
   },
   "recent_matches": [
+    {
+      "id": "b85b75c1-410e-4ade-a8ef-40f3c8130169",
+      "finished_at": "2026-12-16T18:02:55.000Z",
+      "data_source": "matchmaking",
+      "outcome": "loss",
+      "rank": 9051,
+      "rank_type": 11,
+      "map_name": "de_ancient",
+      "leetify_rating": -0.0612,
+      "score": [
+        10,
+        13
+      ],
+      "preaim": 5.98,
+      "reaction_time_ms": 563,
+      "accuracy_enemy_spotted": 35.84,
+      "accuracy_head": 6.15,
+      "spray_accuracy": 32.35
+    },
     {
       "id": "f48f6d34-e7e6-4852-a9b9-1a7f17b78629",
       "finished_at": "2026-12-16T17:11:43.000Z",
@@ -1954,25 +1973,6 @@
       "accuracy_enemy_spotted": 27.52,
       "accuracy_head": 14.52,
       "spray_accuracy": 20.37
-    },
-    {
-      "id": "8f50bbf7-b31a-4785-9e98-baf09490ebcf",
-      "finished_at": "2026-12-03T18:51:40.000Z",
-      "data_source": "matchmaking",
-      "outcome": "win",
-      "rank": 7038,
-      "rank_type": 11,
-      "map_name": "de_dust2",
-      "leetify_rating": 0.0391,
-      "score": [
-        13,
-        5
-      ],
-      "preaim": 5.56,
-      "reaction_time_ms": 500,
-      "accuracy_enemy_spotted": 33.33,
-      "accuracy_head": 12.2,
-      "spray_accuracy": 38.1
     }
   ],
   "recent_teammates": [
@@ -1982,7 +1982,7 @@
     },
     {
       "steam64_id": "76561199863911261",
-      "recent_matches_count": 12
+      "recent_matches_count": 11
     }
   ]
 }
